@@ -1,6 +1,5 @@
 # FutUaiMod Wiki
 
-## Navegação
 
 - [Entidades](Entidades)
 - [Itens](Itens)
