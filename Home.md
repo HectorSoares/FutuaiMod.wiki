@@ -1,3 +1,5 @@
+# FutUaiMod Wiki
+
 ## Navegação
 
 - [Entidades](Entidades)
