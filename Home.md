@@ -7,6 +7,3 @@
 - [Itens](Itens)
 - [Estruturas](Estruturas)
 - [Pinturas](Pinturas)
-- [Sons](Sons)
-- [Mecânicas](Mecanicas)
-- [Lore](Lore)
