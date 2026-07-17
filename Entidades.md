@@ -1,4 +1,4 @@
-# Entidades
+[← Voltar para Home](Home)
 
 ## Personagens
 
