@@ -1,4 +1,4 @@
-[← Voltar para Itens](Itens)
+[← Voltar para Entidades](Entidades)
 <br>
 <img width="320" height="325" alt="image" src="https://github.com/user-attachments/assets/b855c184-c774-4a9c-af97-6f86dc985ad3" />
 
