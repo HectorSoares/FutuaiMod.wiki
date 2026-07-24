@@ -6,4 +6,7 @@
 
 
 
-Uma criatura rara conhecida por inconfundivél pochete rosa. Apesar dos rumores, sua pochete guarda apenas uma pequena bombinha que ele carrega por aí. Ele não usa nenhum tipo de droga, apenas gosta de andar no estilo. Ao encontrar o Raposão e o Raposinho juntos, o Pombo deixa cair um item especial.
+Uma criatura rara, conhecida por sua inconfundível pochete rosa. Apesar dos rumores, sua pochete guarda apenas uma pequena bombinha que ele carrega por aí. Ele não usa nenhum tipo de droga, apenas gosta de andar no estilo.
+
+Fanático pelo seu time de coração, o Pombo tem um carinho especial por seus mascotes favoritos. Dizem que, quando se depara com eles juntos, algo muito especial pode acontecer, fazendo com que ele deixe cair um item que normalmente jamais abandonaria. Ninguém sabe ao certo o que há por trás desse estranho acontecimento... mas talvez valha a pena observar o Pombo quando seus companheiros favoritos estiverem por perto.
+
