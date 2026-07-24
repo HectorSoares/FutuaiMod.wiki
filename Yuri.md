@@ -4,5 +4,7 @@
 
 
 
-Um ogro temido por todos que se aventuram pelas florestas durante a noite. Seu ronco ecoa por quilômetros e, quando desperta, Yuri passa a perseguir qualquer um que tenha o azar de cruzar seu caminho. Sua presença é capaz de "transformar o mundo em preto", mergulhando os aventureiros na escuridão enquanto ele cantarola trechos de Black, do Pearl Jam. Dizem que sua fúria só pode ser interrompida por uma única coisa: um Maço de Porto Faria.
+Um ogro temido por todos que se aventuram pelas florestas durante a noite. Seu ronco pode ser ouvido a quilômetros de distância e, quando desperta, Yuri passa a perseguir qualquer um que tenha o azar de cruzar seu caminho. Sua presença é capaz de **"transformar o mundo em preto"**, mergulhando os aventureiros na escuridão enquanto ele cantarola trechos de *Black*, do Pearl Jam.
+
+Um grande apreciador de adrenalina, dizem que sua fúria pode ser aplacada por algo que ele aprecia tanto quanto a própria música. Talvez seja uma ironia do destino que um ogro que gosta tanto de *Black* só possa ser acalmado por aquilo que, pouco a pouco, também pode deixar seus pulmões pretos.
 
