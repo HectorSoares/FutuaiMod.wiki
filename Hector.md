@@ -1,5 +1,8 @@
 [← Voltar para Entidades](Entidades)
 <br>
+<img width="234" height="373" alt="image" src="https://github.com/user-attachments/assets/b0a570f7-0766-4a6c-9aab-565a2cb3a43f" />
+<img width="239" height="325" alt="image" src="https://github.com/user-attachments/assets/a17a590f-82dd-4ba4-8348-d6cbd333f2ab" />
+
 
 ### O Criador Perdido
 
