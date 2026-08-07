@@ -1,6 +1,6 @@
 [← Voltar para Entidades](Entidades)
 <br>
-<img width="226" height="366" alt="image" src="https://github.com/user-attachments/assets/68b4b57a-1d50-4226-8e79-e81a507f9699" />
+<img width="305" height="381" alt="image" src="https://github.com/user-attachments/assets/1154cf54-085a-4aad-b17a-02c454271a70" />
 
 
 
